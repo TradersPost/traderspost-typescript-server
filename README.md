@@ -8,11 +8,13 @@ It uses the package [@traderspost/relay](https://github.com/TradersPost/tradersp
 
 ## Start
 
-You need [Node](https://nodejs.org) 24 or newer. With the [TradersPost command line](https://github.com/TradersPost/traderspost-cli):
+You need [Node](https://nodejs.org) 24 or newer. With the [TradersPost command line](https://github.com/TradersPost/traderspost-cli) 0.8.0 or newer:
 
 ```bash
 tp new my-app --server typescript
 ```
+
+`tp --version` says which one you have. Version 0.7.1 does not know this server yet.
 
 It makes an app for iPhone, Android, the Mac and the browser in `client/`, and this server in `server/`. They already work together. In `server/`:
 
