@@ -1,0 +1,30 @@
+{
+    "name": "traderspost-typescript-server",
+    "version": "0.1.0",
+    "private": true,
+    "license": "Apache-2.0",
+    "type": "module",
+    "engines": {
+        "node": ">=24"
+    },
+    "scripts": {
+        "start": "node src/main.ts",
+        "demo": "node src/main.ts --demo",
+        "lint": "biome check --error-on-warnings .",
+        "format": "biome check --write .",
+        "typecheck": "tsc",
+        "test": "node --test",
+        "check": "npm run lint && npm run typecheck && npm test"
+    },
+    "dependencies": {
+        "@traderspost/relay": "https://github.com/TradersPost/traderspost-typescript-relay/releases/download/v0.1.1/traderspost-relay-0.1.1.tgz",
+        "@traderspost/sdk": "^0.7.0",
+        "pg": "^8.23.0"
+    },
+    "devDependencies": {
+        "@biomejs/biome": "2.6.12",
+        "@types/node": "^24.0.0",
+        "@types/pg": "^8.18.0",
+        "typescript": "7.1.2"
+    }
+}

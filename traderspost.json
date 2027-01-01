@@ -1,0 +1,13 @@
+{
+    "name": "traderspost-typescript-server",
+    "description": "The server of a trading app on TradersPost, in TypeScript",
+    "server": {
+        "language": "typescript",
+        "folder": ".",
+        "install": ["npm", "ci"],
+        "start": ["npm", "start"],
+        "demo": ["npm", "run", "demo"],
+        "test": ["npm", "test"],
+        "nameIn": ["package.json", "package-lock.json", "src/app.ts", "src/settings.ts", "README.md"]
+    }
+}
